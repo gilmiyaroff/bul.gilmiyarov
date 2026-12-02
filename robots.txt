@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ceo.skvoznyak.kz/sitemap.xml
